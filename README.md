@@ -36,3 +36,7 @@ Hour figures are planning estimates, not guarantees.
 ## License
 
 MIT
+
+## For AI agents
+
+Point your AI agent at this repo. It can run the check through MCP or read `agents.json`. See [AGENTS.md](AGENTS.md).
