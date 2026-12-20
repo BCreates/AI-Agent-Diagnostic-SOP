@@ -2,6 +2,8 @@
 
 Your AI FDE: turns business workflows into AI agents. It starts with the **AI Back Office Check**: three answers in, the first three AI agents and a 7-day plan out.
 
+> **What is an FDE?** A forward deployed engineer is the person who sits with your team, finds the work worth handing to AI, and builds it. This repo lets your own AI agent do the first part: the interview.
+
 Built by Bonnie Factor, Leading With Success.
 
 ## The AI Back Office Check
