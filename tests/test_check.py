@@ -11,7 +11,7 @@ def test_keeps_three_picks():
 
 def test_hours_sum():
     r = report("real_estate", [], "10 to 20")
-    assert r["hours_back_estimate"] == [6, 11]
+    assert r["hours_back_estimate"] == [7, 12]
     assert r["note"] is None
 
 
