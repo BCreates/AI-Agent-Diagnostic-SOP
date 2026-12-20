@@ -1,6 +1,6 @@
 # AI Agent Diagnostic SOP
 
-Turns business workflows into AI agents. It starts with the **AI Back Office Check**: three answers in, the first three AI agents and a 7-day plan out.
+Your AI FDE: turns business workflows into AI agents. It starts with the **AI Back Office Check**: three answers in, the first three AI agents and a 7-day plan out.
 
 Built by Bonnie Factor, Leading With Success.
 
