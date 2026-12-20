@@ -13,7 +13,10 @@ Add to your agent's MCP config:
 """
 from __future__ import annotations
 
-from mcp.server.fastmcp import FastMCP
+try:
+    from mcp.server.fastmcp import FastMCP  # mcp 1.x
+except ImportError:  # mcp 2.x renamed FastMCP
+    from mcp.server.mcpserver import MCPServer as FastMCP
 
 from .check import DATA, report
 

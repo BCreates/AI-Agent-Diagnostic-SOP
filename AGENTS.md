@@ -5,7 +5,7 @@ This repo exposes the **AI Back Office Check** so your agent can run it for a sm
 ## Option 1: MCP (Claude Desktop, Cursor, Codex, any MCP client)
 
 ```bash
-pip install mcp
+pip install "mcp<2"
 ```
 
 ```json
